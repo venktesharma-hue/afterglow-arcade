@@ -6,6 +6,8 @@ Four offline games in one browser launcher, plus a native Windows companion.
 
 ## Play
 
+[Play Afterglow Arcade in your browser](https://venktesharma-hue.github.io/afterglow-arcade/)
+
 Download the repository and extract it, then open **Afterglow.html** in Chrome or Edge. No server or dependency installation is required. Press **1–4** to choose a game and **Esc** for the menu.
 
 | Game | First steps |
@@ -16,3 +18,4 @@ Download the repository and extract it, then open **Afterglow.html** in Chrome o
 | Breakpoint | Select a structure, aim and hold to charge a shot. Use 1–4 to switch tools. |
 
 See the [controls and build guide](source/README.md) for details. Third-party license files are included in the source directory.
+
