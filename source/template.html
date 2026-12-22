@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Afterglow Arcade</title>
+<link rel="stylesheet" href="assets/arcade.css">
+</head>
+<body>
+<main id="lobby">
+<header><div class="wordmark"><i></i>AFTERGLOW <span>ARCADE</span></div><div class="barBtns"><button class="sound"></button><button class="full" aria-label="Toggle fullscreen" title="Fullscreen">⛶</button></div></header>
+<div class="collection"><div class="intro"><h1>Choose your game<span>.</span></h1><small>COLLECTION &nbsp; / &nbsp; 01 — 04</small></div>
+<div id="cards"></div></div>
+<footer><span><i></i> Offline &nbsp;·&nbsp; Ready to play</span><span><kbd>1</kbd> – <kbd>4</kbd> &nbsp; Quick launch &nbsp; &nbsp; <kbd>Esc</kbd> &nbsp; Menu</span></footer>
+</main>
+<div id="bar" hidden><button id="back">‹ &nbsp; Arcade</button><b id="title"></b><div class="barBtns"><button class="sound"></button><button class="full" aria-label="Toggle fullscreen">⛶</button><button id="pause" aria-label="Pause and controls">Ⅱ &nbsp; Menu</button></div></div>
+<main id="game" hidden></main>
+<div id="overlay" hidden><section><small>PAUSED &nbsp; / &nbsp; CONTROLS</small><h2></h2><p></p><button id="resume">Resume</button><button id="again">Reopen game</button><button id="quit">Back to arcade</button></section></div>
+<script src="assets/arcade.js"></script>
+</body>
+</html>
