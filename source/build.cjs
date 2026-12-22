@@ -11,8 +11,7 @@ const js = esbuild.buildSync({
 const css = read('assets/arcade.css').replace(/url\(([\w-]+\.woff2)\)/g, (_, font) => 'url('+data('assets/'+font,'font/woff2')+')');
 const html = read('template.html')
   .replace('<link rel="stylesheet" href="assets/arcade.css">',()=>'<style>'+css+'</style>')
-  .replace('<script src="assets/arcade.js"></script>',()=>'<script>'+js.replaceAll('</script','<\\/script').replace('assets/miso.png',()=>data('assets/miso.png','image/png'))+'</script>');
-if(html.includes('assets/miso.png')||!html.includes('data:image/png'))throw new Error('The sprite atlas was not bundled');
+  .replace('<script src="assets/arcade.js"></script>',()=>'<script>'+js.replaceAll('</script','<\\/script')+'</script>');
 fs.writeFileSync('../Afterglow.html', html);
 console.log('Built Afterglow.html', Buffer.byteLength(html),'bytes');
 
